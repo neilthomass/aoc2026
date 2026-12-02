@@ -80,3 +80,4 @@ if __name__ == "__main__":
         fetch()
     except (EOFError, OSError, ValueError, requests.RequestException) as error:
         sys.exit(f"Could not fetch input: {error}")
+        
