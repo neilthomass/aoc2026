@@ -31,7 +31,7 @@ def part2() -> None:
         if not counts:
             break
             
-        current, dist = max(((char, distance(current, char)) for char in counts), key=lambda x: x[1])
+        current, dist = max(((char, distance(current, char)) for char in counts), key = lambda x: x[1])
         
         total += dist
         counts[current] -= 1
